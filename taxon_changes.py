@@ -26,7 +26,7 @@ V0_WEB_API_URL = "https://www.inaturalist.org/taxon_changes.json"
 # 観察データの取得にはv1 APIを使用する
 V1_API_BASE_URL = "https://api.inaturalist.org/v1"
 
-# main.py のディレクトリを取得
+# スクリプトのディレクトリを取得
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # ログ設定
