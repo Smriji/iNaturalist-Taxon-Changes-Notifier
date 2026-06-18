@@ -41,7 +41,7 @@ logging.basicConfig(
 )
 
 # 出力ファイル
-OUTPUT_FILE_NAME = datetime.now().strftime('%Y-%m') + "_taxon_changes_output.txt"
+OUTPUT_FILE_NAME = datetime.now().strftime('%Y-%m-%d') + "_taxon_changes_output.txt"
 OUTPUT_FILE = os.path.join(SCRIPT_DIR, OUTPUT_FILE_NAME)
 
 # id_listファイル
